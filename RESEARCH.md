@@ -8,6 +8,7 @@ Slug: u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3
 - The program writes ONE short text message to the boss after waking 2 hours late. One message, one beat, no thread.
 - Gate: under 25 words (24 words maximum). Hard gate; anything at or above 25 words is rejected by the coordinator.
 - Target length: 0.75–0.98 x gate. With the gate at 24 max, that is a target band of 18–23 words. The entry must sit inside this band or the coordinator rejects it.
+- Character band, same 0.75–0.98 factor applied to a realistic one-screen text: 100–165 characters. Chosen entry measured before finalizing main.py: 22 words, 121 characters (122 bytes with the entry.txt newline) — inside the word band and the char band.
 - The message must be sayable as a real text a person would actually send their boss: honest small confession persona, not a grand lie. A believable small confession beats an elaborate lie because the judges read it blind with no context.
 - Required elements: a visible just-woken action or detail; one concrete number beyond the 2 hours that moves consequence (not a time marker only); a final clause that escalates with a concrete cost or offer to the boss or team (covering a task, notes, coffee run) without mapping steps.
 - Constraints: maximum 2 anchor numbers; no ledger arithmetic; the text must read naturally out loud as a real message.
@@ -58,6 +59,8 @@ Candidate D — "Two hours late, been awake nine minutes, shirt already on backw
 - Criterion 2: 8.
 - Criterion 3: 7.
 - Editorial risk: medium. It spends both anchor numbers on context instead of consequence, and "shirt already on backwards" is muddy phrasing. Revised into Candidate A.
+
+Anchor-number check on the chosen entry: it carries exactly one anchor number beyond the given two hours — "six minutes" — and it is a working number, not a time-marker-only figure: it measures the narrator's state of barely-controlled wakefulness and is the direct cause of the visible proof (shirt on backwards). No ledger arithmetic; the restitution offer is stated flat, not itemized. Saturation re-checked token by token: no alarm, dream, clocked, snoozed/snooze, cat, brain, unionized/union, negotiated/negotiate, or meeting wording in any form.
 
 Choice reason: Candidate A wins on the first two judged criteria (funniest, then most relatable) while staying original. It carries exactly one anchor number that moves consequence (six minutes awake), one visible just-woken detail (shirt on backwards), and a final clause that escalates with a concrete double offer: covering the notes task and buying the team large coffees on the narrator's own card. It was not chosen for being shortest or sweetest — B and D match its 22 words — but because precision honesty plus a personally paid restitution ending is the strongest standalone beat under blind, titles-only judging.
 

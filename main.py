@@ -40,6 +40,12 @@ def main():
         f"target band violated: {n_words} words not in [{BAND_MIN_WORDS}, {BAND_MAX_WORDS}]"
     )
 
+    # Character band (same 0.75-0.98 x gate factor on a realistic one-screen text).
+    CHAR_MIN, CHAR_MAX = 100, 165
+    assert CHAR_MIN <= n_chars <= CHAR_MAX, (
+        f"char band violated: {n_chars} chars not in [{CHAR_MIN}, {CHAR_MAX}]"
+    )
+
     path = output_path()
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(ENTRY + "\n")
